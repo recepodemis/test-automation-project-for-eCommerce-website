@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Get Basket Products Success Response",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "productId",
+      "basketQuantity",
+      "price",
+      "maxOrderQuantity",
+      "productName",
+      "isSellable",
+      "merchantId"
+    ],
+    "properties": {
+      "productId": {
+        "type": "integer"
+      },
+      "basketQuantity": {
+        "type": "integer"
+      },
+      "price": {
+        "type": "number"
+      },
+      "maxOrderQuantity": {
+        "type": "integer"
+      },
+      "productName": {
+        "type": "string"
+      },
+      "isSellable": {
+        "type": "boolean"
+      },
+      "merchantId": {
+        "type": "integer"
+      }
+    },
+    "additionalProperties": false
+  }
+}

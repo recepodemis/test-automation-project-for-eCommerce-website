@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Add Products Success Schema",
+  "type": "object",
+  "required": [
+    "status",
+    "message",
+    "data"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "success"
+      ]
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "productId",
+          "productName",
+          "basketQuantity",
+          "price",
+          "totalPrice",
+          "maxOrderQuantity",
+          "isSellable",
+          "merchantId"
+        ],
+        "properties": {
+          "productId": {
+            "type": "integer"
+          },
+          "productName": {
+            "type": "string"
+          },
+          "basketQuantity": {
+            "type": "integer"
+          },
+          "price": {
+            "type": "number"
+          },
+          "totalPrice": {
+            "type": "number"
+          },
+          "maxOrderQuantity": {
+            "type": "integer"
+          },
+          "isSellable": {
+            "type": "boolean"
+          },
+          "merchantId": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

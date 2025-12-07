@@ -1,0 +1,76 @@
+# Java build files
+target/
+out/
+build/
+bin/
+
+# IntelliJ IDEA / Eclipse / VSCode
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+
+# Maven
+log/
+logs/
+*.log
+mvnw
+mvnw.cmd
+!/.mvn/wrapper/maven-wrapper.jar
+.mvn/
+dependency-reduced-pom.xml
+
+# Gradle (if used)
+.gradle/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*.old
+
+# Reports
+/allure-results/
+/allure-report/
+/test-output/
+/surefire-reports/
+/reports/
+/target/surefire-reports/
+
+# Environment / Config
+.env
+config.properties
+*.local.properties
+
+# IDE metadata
+*.class
+*.ctxt
+
+# Test data or mock files (if generated)
+*.json
+*.csv
+*.yaml
+!src/test/resources/**
+
+# Coverage reports
+/coverage/
+/jacoco.exec
+/jacoco-report/
+
+# Generated files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Cache
+.cache/
